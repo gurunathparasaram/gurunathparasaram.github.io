@@ -27,6 +27,7 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - **Plain and game modes stay in sync** through `_data/levels.yml`; game mode only changes navigation and styling.
 
 ## Design
+- Buttons are blue in plain mode (Dec 2026), through their own `--btn` / `--btn-ink` tokens; links and other accents stay teal. Game mode buttons keep following `--accent`.
 - Redesigned in Nov 2026, replacing a Minimal Mistakes fork that still carried a previous owner's papers, CV files and travel list (all removed).
 - Plain mode: warm paper palette, Fraunces headings, system body font. Game mode: meadow (light) or night-sky (dark) palette, Press Start 2P for labels, chunky borders, quest map, HUD, toast.
 - Inspirations, not copied: text-first AI researcher sites; recruiter-friendly impact up front; game-style portfolios that keep a professional default and an easy exit.
@@ -43,4 +44,5 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [ ] Optional: link the X profile from the Home buttons and footer.
 
 ## Changelog
+- **2026-12-16** · Blue buttons in plain mode.
 - **2026-11-02** · First version, collected from the redesign and follow-up sessions (PRs #1-#6).

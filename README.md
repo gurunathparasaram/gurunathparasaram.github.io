@@ -83,6 +83,7 @@ Commit `~/dotfiles` to a private GitHub repo. Never commit secrets (API keys, to
 
 ## Changelog
 Site and docs history, newest first. PRs are in [GitHub](https://github.com/gurunathparasaram/gurunathparasaram.github.io/pulls?q=is%3Apr).
+- **2026-12-16** · Buttons in plain mode changed from green to blue.
 - **2026-11-02** · Docs reorganized into README, `docs/`, `AGENTS.md` and `CLAUDE.md`; cross-project preferences file added.
 - **2026-11-02** · CV renamed Experience (`/experience/`); figures written in words; payment-integrity result credited to the program, with Gurunath leading its AI core (#6).
 - **2026-11-02** · X feed: live timeline loads automatically, plus hand-picked posts (#5). X handle set to `guru__nath` (#4).
