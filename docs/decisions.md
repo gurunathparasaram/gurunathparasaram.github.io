@@ -28,6 +28,7 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - **Plain and game modes stay in sync** through `_data/levels.yml`; game mode only changes navigation and styling.
 
 ## Design
+- **Phones (≤720px): header is not sticky.** With both the header and the game HUD sticky at the top, the HUD slid under the header and its buttons could not be reached. Now only the HUD sticks in game mode, and plain mode gets the full screen for content. Links that stand alone have a tap area of about 40px.
 - Redesigned in Nov 2026, replacing a Minimal Mistakes fork that still carried a previous owner's papers, CV files and travel list (all removed).
 - Plain mode: warm paper palette, Fraunces headings, system body font. Game mode: meadow (light) or night-sky (dark) palette, Press Start 2P for labels, chunky borders, quest map, HUD, toast.
 - Inspirations, not copied: text-first AI researcher sites; recruiter-friendly impact up front; game-style portfolios that keep a professional default and an easy exit.
@@ -44,5 +45,6 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [ ] Optional: link the X profile from the Home buttons and footer.
 
 ## Changelog
+- **2026-12-18** · Phone layout decision added (non-sticky header, tap areas).
 - **2026-12-18** · Name decision added (Guru Parasaram); PDF path is now `assets/guru-parasaram.pdf`.
 - **2026-11-02** · First version, collected from the redesign and follow-up sessions (PRs #1-#6).

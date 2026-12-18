@@ -83,6 +83,7 @@ Commit `~/dotfiles` to a private GitHub repo. Never commit secrets (API keys, to
 
 ## Changelog
 Site and docs history, newest first. PRs are in [GitHub](https://github.com/guruparasaram/guruparasaram.github.io/pulls?q=is%3Apr).
+- **2026-12-18** · Phones: header scrolls away so the game HUD stays reachable; bigger tap areas for footer, contact and Life tab links; US states in two columns.
 - **2026-12-18** · Name is now Guru Parasaram everywhere; links updated to linkedin.com/in/guruparasaram, github.com/guruparasaram and guruparasaram.github.io; PDF renamed `assets/guru-parasaram.pdf`, photo `assets/img/guru.jpg`.
 - **2026-11-02** · Docs reorganized into README, `docs/`, `AGENTS.md` and `CLAUDE.md`; cross-project preferences file added.
 - **2026-11-02** · CV renamed Experience (`/experience/`); figures written in words; payment-integrity result credited to the program, with Guru leading its AI core (#6).

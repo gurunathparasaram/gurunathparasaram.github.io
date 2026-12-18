@@ -241,7 +241,7 @@ html:not([data-mode="game"]) .game-only, .no-js .game-only { display: none !impo
 .projects { padding-left: 1.1rem; }
 
 /* ---------- Life ---------- */
-.states { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+.states { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
 .state { padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--muted); font-size: .92rem; }
 .state.is-visited { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); font-weight: 600; }
 .state-meta { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); }
@@ -419,4 +419,13 @@ html:not([data-mode="game"]) .game-only, .no-js .game-only { display: none !impo
   body { background: #fff; color: #000; font-size: 11pt; }
   .card, .news { box-shadow: none; }
   a { color: inherit; }
+}
+
+/* ---------- Phones (2026-12-18) ----------
+   Header scrolls away so the game HUD (sticky at top: 0) stays reachable and
+   more of the screen is content. Links that sit alone get a 40px+ tap area. */
+@media (max-width: 720px) {
+  .site-header { position: static; }
+  .subnav a { padding: .55rem .95rem; }
+  .footer-links a, .exp-contact a, .more-link { display: inline-block; padding: .55rem .1rem; }
 }
