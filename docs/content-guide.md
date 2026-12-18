@@ -65,7 +65,7 @@ Items are sorted newest first. No career or education updates here. LinkedIn has
 Keep it short; the PDF carries the full résumé. The Tiger Analytics title stays **Data Scientist**.
 
 ## Résumé PDF
-Export from Overleaf and save as **`assets/gurunath-parasaram.pdf`**, replacing the one-page placeholder. The "PDF" button on Home and "Download PDF" on Experience already point to it. Check that the PDF itself follows the content rules (no phone number, no client names) before publishing it.
+Export from Overleaf and save as **`assets/guru-parasaram.pdf`**, replacing the one-page placeholder. The "PDF" button on Home and "Download PDF" on Experience already point to it. Check that the PDF itself follows the content rules (no phone number, no client names) before publishing it.
 
 ## Reading
 `_data/reading.yml` has three shelves:

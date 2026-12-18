@@ -7,7 +7,7 @@ redirect_from:
 ---
 {%- assign p = site.data.profile -%}
 <div class="game-only start-screen">
-  <p class="pixel start-kicker">Gurunath's quest</p>
+  <p class="pixel start-kicker">Guru's quest</p>
   <p class="start-text">{{ site.data.levels | size }} levels. Each one opens a part of this site. Pick a level on the map, or scroll down to play level 1.</p>
   {% include quest-map.html id="quest-home" %}
 </div>
@@ -22,7 +22,7 @@ redirect_from:
       {%- if p.availability != "" %}<p class="availability">{{ p.availability }}</p>{% endif %}
       <p class="hero-actions">
         <a class="btn btn-primary" href="{{ '/experience/' | relative_url }}">{% include icon.html name="scroll" %}Experience</a>
-        <a class="btn" href="{{ '/assets/gurunath-parasaram.pdf' | relative_url }}">{% include icon.html name="download" %}PDF</a>
+        <a class="btn" href="{{ '/assets/guru-parasaram.pdf' | relative_url }}">{% include icon.html name="download" %}PDF</a>
         <a class="btn" href="#contact" data-email-btn>{% include icon.html name="mail" %}Email</a>
         {%- for l in p.links %}
         <a class="btn btn-quiet" href="{{ l.url }}" rel="me noopener">{% include icon.html name=l.icon %}{{ l.label }}</a>

@@ -77,7 +77,7 @@ bundle exec jekyll build
 Serve `_site/` and check: plain and game mode (`?mode=plain`, `?mode=game`), light and dark, a 390px-wide viewport, and the browser console. Search the built site for anything the content rules forbid before publishing.
 
 ## Workflow
-Work on a branch, open a PR, squash-merge to `main`; GitHub Pages deploys `main`. Merging is publishing, so merge only when Gurunath asks.
+Work on a branch, open a PR, squash-merge to `main`; GitHub Pages deploys `main`. Merging is publishing, so merge only when Guru asks.
 
 ## Changelog
 - **2026-11-02** · First version, written after the Experience rename and the X feed changes.

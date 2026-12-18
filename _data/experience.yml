@@ -1,6 +1,6 @@
 # Content for the /experience/ page and the Home page ("Selected work").
 # Keep each role short: `summary` is 1-3 sentences (Markdown allowed), `stack` one line.
-# The full resume is the PDF at /assets/gurunath-parasaram.pdf.
+# The full resume is the PDF at /assets/guru-parasaram.pdf.
 roles:
   - company: Tiger Analytics
     role: Data Scientist
@@ -70,7 +70,7 @@ projects:
     url: https://github.com/jacobkj314/salASR/
     text: Saliency methods for a fine-tuned Whisper speech recognition model.
   - name: Explainable Deep Learning
-    url: https://github.com/gurunathparasaram/explainable_deep_learning
+    url: https://github.com/guruparasaram/explainable_deep_learning
     text: Experiments with explanation methods for deep learning models.
 
 # Home page "Selected work": one or two sentences each.

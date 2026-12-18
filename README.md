@@ -1,6 +1,6 @@
-# gurunathparasaram.github.io
+# guruparasaram.github.io
 
-Personal website of Gurunath Parasaram: **https://gurunathparasaram.github.io/**
+Personal website of Guru Parasaram: **https://guruparasaram.github.io/**
 
 A small Jekyll site that GitHub Pages builds by itself: no theme gem, no npm and no build workflow. All content lives in data files (`_data/*.yml`) and Markdown, and both site modes read from the same files.
 
@@ -16,7 +16,7 @@ A small Jekyll site that GitHub Pages builds by itself: no theme gem, no npm and
 
 | Doc | For | What's in it |
 | --- | --- | --- |
-| [docs/content-guide.md](docs/content-guide.md) | Gurunath | How to update every part of the site: news, posts, experience, reading, travel, Telugu, X feed, PDF |
+| [docs/content-guide.md](docs/content-guide.md) | Guru | How to update every part of the site: news, posts, experience, reading, travel, Telugu, X feed, PDF |
 | [docs/architecture.md](docs/architecture.md) | Anyone changing code | How the pages, modes, news box, map and styles work |
 | [docs/decisions.md](docs/decisions.md) | Everyone | What was decided and why, plus the open to-do list |
 | [AGENTS.md](AGENTS.md) | AI coding agents | Content rules that must always hold, and how to work in this repo |
@@ -24,7 +24,7 @@ A small Jekyll site that GitHub Pages builds by itself: no theme gem, no npm and
 
 None of these files are published on the site (see `exclude` in `_config.yml`).
 
-`docs/claude-user-CLAUDE.md` holds Gurunath's working preferences for all projects; copy it to `~/.claude/CLAUDE.md` (see [Backing up Claude settings](#backing-up-claude-settings)).
+`docs/claude-user-CLAUDE.md` holds Guru's working preferences for all projects; copy it to `~/.claude/CLAUDE.md` (see [Backing up Claude settings](#backing-up-claude-settings)).
 
 ## The site at a glance
 
@@ -82,9 +82,10 @@ Commit `~/dotfiles` to a private GitHub repo. Never commit secrets (API keys, to
 - Icons, the quest map and the avatar were drawn for this site.
 
 ## Changelog
-Site and docs history, newest first. PRs are in [GitHub](https://github.com/gurunathparasaram/gurunathparasaram.github.io/pulls?q=is%3Apr).
+Site and docs history, newest first. PRs are in [GitHub](https://github.com/guruparasaram/guruparasaram.github.io/pulls?q=is%3Apr).
+- **2026-12-18** · Name is now Guru Parasaram everywhere; links updated to linkedin.com/in/guruparasaram, github.com/guruparasaram and guruparasaram.github.io; PDF renamed `assets/guru-parasaram.pdf`, photo `assets/img/guru.jpg`.
 - **2026-11-02** · Docs reorganized into README, `docs/`, `AGENTS.md` and `CLAUDE.md`; cross-project preferences file added.
-- **2026-11-02** · CV renamed Experience (`/experience/`); figures written in words; payment-integrity result credited to the program, with Gurunath leading its AI core (#6).
+- **2026-11-02** · CV renamed Experience (`/experience/`); figures written in words; payment-integrity result credited to the program, with Guru leading its AI core (#6).
 - **2026-11-02** · X feed: live timeline loads automatically, plus hand-picked posts (#5). X handle set to `guru__nath` (#4).
 - **2026-11-02** · News fills from blog posts and manual items; one page list (`levels.yml`) drives both modes; Reading split into Fiction, Non-fiction and Technical articles (#3).
 - **2026-11-02** · Shorter experience entries; Telugu panel removed from Home; RSS and sample post removed; city references removed; Travel lists US states (#2).
