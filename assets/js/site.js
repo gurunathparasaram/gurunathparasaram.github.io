@@ -329,7 +329,7 @@
     var tipText = function (name) {
       var v = visits[name];
       var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
-      if (!v) return '<strong>' + esc(name) + '</strong>Not visited yet';
+      if (!v) return '<strong>' + esc(name) + '</strong>Not visited';
       var extra = [v.when, v.note].filter(Boolean).map(esc).join(' · ');
       return '<strong>' + esc(name) + '</strong>Visited' + (extra ? ' · ' + extra : '');
     };
