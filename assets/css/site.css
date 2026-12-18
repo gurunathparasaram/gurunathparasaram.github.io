@@ -246,6 +246,17 @@ html:not([data-mode="game"]) .game-only, .no-js .game-only { display: none !impo
 .state.is-visited { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); font-weight: 600; }
 .state-meta { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); }
 :root[data-mode="game"] .state { border: 2px solid var(--edge); border-radius: 4px; }
+.us-map-figure { margin: 0 0 1.25rem; }
+.us-map { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 4px; max-width: 40rem; }
+.us-tile { aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: clamp(.58rem, 2.3vw, .85rem); font-weight: 600; }
+.us-tile.is-visited { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+:root[data-mode="game"] .us-tile { border: 2px solid var(--edge); border-radius: 2px; }
+.us-map-key { display: flex; align-items: center; gap: .4rem; margin-top: .6rem; font-size: .85rem; color: var(--muted); }
+.key-swatch { display: inline-block; width: .9rem; height: .9rem; border-radius: 3px; border: 1px solid var(--line); background: var(--surface); margin-left: .6rem; }
+.key-swatch:first-child { margin-left: 0; }
+.key-swatch.is-visited { background: var(--accent); border-color: var(--accent); }
+.states-details summary { cursor: pointer; font-weight: 600; padding: .5rem 0; }
+.states-details .states { margin-top: .75rem; }
 .subnav ul { list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-wrap: wrap; gap: .4rem; }
 .subnav a { display: block; padding: .3rem .85rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); font-size: .92rem; }
 .subnav a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }

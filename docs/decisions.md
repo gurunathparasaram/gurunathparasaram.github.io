@@ -10,11 +10,13 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [Changelog](#changelog)
 
 ## Content and wording
+- **Facts match the résumés (2026-12-18).** Contracts are "screened" (not "searchable"); audits grew from about 50 hospitals a year ("dozens a year" on the site) to thousands; EXL says "accuracy for specific query categories from 30% to 90%+" with no rep count; Tiger title is "Data Scientist (AI Engineer)".
 - **Name.** The site uses "Guru Parasaram" (2026-12-18), matching the résumés and LinkedIn. The legal name is not shown on the site. Links: linkedin.com/in/guruparasaram, github.com/guruparasaram, guruparasaram.github.io.
+- **Travel map.** A tile grid (one square per state, placed roughly by geography) instead of state outlines: no map data to download, equal-size squares stay readable on phones, and the full list stays in a collapsible section for screen readers and notes.
 - **Experience, not CV.** The work-history page is "Experience" at `/experience/`; `/cv/` and `/resume/` redirect. The PDF is `assets/guru-parasaram.pdf`. No job-seeking language anywhere.
 - **Credit for the payment-integrity result.** It came from a multi-team program. Guru led technical development of its AI core (agentic contract extraction) and worked with business and legal leads. Wording: "Led the AI core of a payment-integrity program that identified millions of dollars in overpayments." Never imply he alone found or saved the money. This matches his LinkedIn.
 - **General figures, in words.** "millions of dollars", "tens of thousands of contracts", "thousands of service reps", "tens of thousands of requests per second". No exact amounts or counts, and no placeholders like `$xx M`.
-- **Short experience.** 1-3 sentences per role plus a stack line; the PDF has the full résumé. The Tiger Analytics title is **Data Scientist**, matching the résumé on file.
+- **Short experience.** 1-3 sentences per role plus a stack line; the PDF has the full résumé. The Tiger Analytics title is **Data Scientist (AI Engineer)**, matching the résumés.
 - **Privacy.** No client names, internal product names, client-related US states, visa or work-authorization status, phone number, or home city. Job locations say "USA" or "India".
 - **Voice.** Plain, factual, no inflated adjectives.
 - **Data analysis** is a focus area and a skills row (EDA, statistical analysis, SQL, PySpark, pandas, NumPy, Matplotlib).
@@ -45,6 +47,7 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [ ] Optional: link the X profile from the Home buttons and footer.
 
 ## Changelog
+- **2026-12-18** · Facts aligned with the résumés; travel tile map; certifications.
 - **2026-12-18** · Phone layout decision added (non-sticky header, tap areas).
 - **2026-12-18** · Name decision added (Guru Parasaram); PDF path is now `assets/guru-parasaram.pdf`.
 - **2026-11-02** · First version, collected from the redesign and follow-up sessions (PRs #1-#6).

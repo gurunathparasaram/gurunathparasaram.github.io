@@ -10,10 +10,21 @@ redirect_from:
 {%- assign places = site.data.travel.places -%}
 <h1 class="page-title">Travel</h1>
 {% include life-nav.html %}
-<p class="lede">US states. The highlighted ones are states I have visited.</p>
+<p class="lede">US states I have visited, highlighted on the map.</p>
 
 <section aria-labelledby="states-title">
   <h2 id="states-title" class="section-title">US states <span class="count">{{ visited.size }} visited</span></h2>
+  <figure class="us-map-figure">
+    <ul class="us-map" aria-label="Map of US states; visited states are highlighted">
+      {%- for t in site.data.us_tiles.tiles %}
+      {%- assign st = states | where: "name", t.name | first %}
+      <li class="us-tile{% if st.visited %} is-visited{% endif %}" style="grid-column: {{ t.col }}; grid-row: {{ t.row }};" title="{{ t.name }}{% if st.visited %} (visited){% endif %}"><span aria-hidden="true">{{ t.abbr }}</span><span class="visually-hidden">{{ t.name }}{% if st.visited %}, visited{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+    <figcaption class="us-map-key"><span class="key-swatch is-visited" aria-hidden="true"></span> Visited <span class="key-swatch" aria-hidden="true"></span> Not yet</figcaption>
+  </figure>
+  <details class="states-details">
+  <summary>All states as a list</summary>
   <ul class="states">
     {%- for st in states %}
     <li class="state{% if st.visited %} is-visited{% endif %}">
@@ -22,6 +33,7 @@ redirect_from:
     </li>
     {%- endfor %}
   </ul>
+  </details>
 </section>
 
 {%- if places and places.size > 0 %}
