@@ -58,6 +58,7 @@ Items are sorted newest first. No career or education updates here. LinkedIn has
 
 ## Experience page
 `_data/experience.yml`:
+- `certifications`: `name`, `detail`, optional `url` (shown after Education).
 - `roles`: each has `company`, `role`, `location` (country only), `dates`, a 1-3 sentence `summary` (Markdown allowed) and a one-line `stack`.
 - `skills`, `education`, `projects`.
 - `highlights`: the three "Selected work" cards on Home.
@@ -86,6 +87,7 @@ Book `status` is `reading`, `read` or `want`; optional `note` and `link`. Articl
 
 ## Travel
 `_data/travel.yml`:
+- The US map on the Travel page uses state outlines in `_includes/us-states-paths.html` (generated; do not edit). Mark a state as visited in `travel.yml` and it is highlighted on the map; its `when` and `note` show when someone hovers or taps the state.
 - `states`: all 50 US states. Mark one as visited: `- { name: Colorado, visited: true, when: "2025", note: Road trip }`.
 - `places`: optional cities or countries (`name`, `country`, `lat`, `lon`, `when`, `note`, optional `photo` + `photo_alt`). They show as cards with pins on a world map (`travel_map: true` in `_config.yml`).
 

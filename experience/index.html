@@ -50,6 +50,15 @@ redirect_from:
     {%- endfor %}
   </section>
 
+  {%- if xp.certifications %}
+  <section aria-labelledby="exp-cert">
+    <h2 id="exp-cert" class="section-title">Certifications</h2>
+    {%- for c in xp.certifications %}
+    <div class="job-head"><h3>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</h3><p class="job-meta">{{ c.detail }}</p></div>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+
   <section aria-labelledby="exp-proj">
     <h2 id="exp-proj" class="section-title">Projects</h2>
     <ul class="projects">

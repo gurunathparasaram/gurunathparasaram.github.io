@@ -5,16 +5,16 @@
 states:
   - { name: Alabama }
   - { name: Alaska }
-  - { name: Arizona }
+  - { name: Arizona, visited: true }
   - { name: Arkansas }
-  - { name: California }
-  - { name: Colorado }
+  - { name: California, visited: true }
+  - { name: Colorado, visited: true }
   - { name: Connecticut }
   - { name: Delaware }
   - { name: Florida }
   - { name: Georgia }
   - { name: Hawaii }
-  - { name: Idaho }
+  - { name: Idaho, visited: true }
   - { name: Illinois }
   - { name: Indiana }
   - { name: Iowa }
@@ -28,9 +28,9 @@ states:
   - { name: Minnesota }
   - { name: Mississippi }
   - { name: Missouri }
-  - { name: Montana }
+  - { name: Montana, visited: true }
   - { name: Nebraska }
-  - { name: Nevada }
+  - { name: Nevada, visited: true }
   - { name: New Hampshire }
   - { name: New Jersey }
   - { name: New Mexico }
@@ -39,7 +39,7 @@ states:
   - { name: North Dakota }
   - { name: Ohio }
   - { name: Oklahoma }
-  - { name: Oregon }
+  - { name: Oregon, visited: true }
   - { name: Pennsylvania }
   - { name: Rhode Island }
   - { name: South Carolina }
@@ -49,10 +49,10 @@ states:
   - { name: Utah, visited: true, when: "2022–2024", note: Grad school }
   - { name: Vermont }
   - { name: Virginia }
-  - { name: Washington }
+  - { name: Washington, visited: true }
   - { name: West Virginia }
   - { name: Wisconsin }
-  - { name: Wyoming }
+  - { name: Wyoming, visited: true }
 
 # places: optional cities or countries, shown as cards with pins on a world map.
 #   name, country, lat, lon (decimal degrees; south/west negative), when, note
