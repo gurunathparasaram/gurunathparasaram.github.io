@@ -78,12 +78,13 @@ Commit `~/dotfiles` to a private GitHub repo. Never commit secrets (API keys, to
 
 ## Credits
 - Fonts from Google Fonts, under the SIL Open Font License: [Fraunces](https://fonts.google.com/specimen/Fraunces), [Noto Sans Telugu](https://fonts.google.com/noto/specimen/Noto+Sans+Telugu) and [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P).
+- US state outlines: [us-atlas](https://github.com/topojson/us-atlas) `states-albers-10m` (ISC), from US Census Bureau boundaries (public domain), pre-rendered into `_includes/us-states-paths.html`.
 - World map outlines: [Natural Earth](https://www.naturalearthdata.com/) (public domain) via [world-atlas](https://github.com/topojson/world-atlas) (ISC), pre-rendered into `_includes/world-land-path.txt`.
 - Icons, the quest map and the avatar were drawn for this site.
 
 ## Changelog
 Site and docs history, newest first. PRs are in [GitHub](https://github.com/guruparasaram/guruparasaram.github.io/pulls?q=is%3Apr).
-- **2026-12-18** · Travel: tile map of US states with visited states highlighted (10 western states). Experience: Certifications section; Tiger title "Data Scientist (AI Engineer)"; EXL figures match the résumés (30% to 90%+ for specific query categories; no rep count); "screened" instead of "searchable"; audits "from dozens of hospitals a year to thousands".
+- **2026-12-18** · Travel: US map (real state outlines) with visited states highlighted; hover, tap or keyboard-focus a state for its name and visit details. 10 western states marked visited. Experience: Certifications section; Tiger title "Data Scientist (AI Engineer)"; EXL figures match the résumés (30% to 90%+ for specific query categories; no rep count); "screened" instead of "searchable"; audits "from dozens of hospitals a year to thousands".
 - **2026-12-18** · Phones: header scrolls away so the game HUD stays reachable; bigger tap areas for footer, contact and Life tab links; US states in two columns.
 - **2026-12-18** · Name is now Guru Parasaram everywhere; links updated to linkedin.com/in/guruparasaram, github.com/guruparasaram and guruparasaram.github.io; PDF renamed `assets/guru-parasaram.pdf`, photo `assets/img/guru.jpg`.
 - **2026-11-02** · Docs reorganized into README, `docs/`, `AGENTS.md` and `CLAUDE.md`; cross-project preferences file added.

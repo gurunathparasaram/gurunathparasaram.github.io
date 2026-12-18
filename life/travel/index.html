@@ -14,15 +14,17 @@ redirect_from:
 
 <section aria-labelledby="states-title">
   <h2 id="states-title" class="section-title">US states <span class="count">{{ visited.size }} visited</span></h2>
+  {%- assign us_visited = visited | map: "name" | join: "|" | prepend: "|" | append: "|" %}
   <figure class="us-map-figure">
-    <ul class="us-map" aria-label="Map of US states; visited states are highlighted">
-      {%- for t in site.data.us_tiles.tiles %}
-      {%- assign st = states | where: "name", t.name | first %}
-      <li class="us-tile{% if st.visited %} is-visited{% endif %}" style="grid-column: {{ t.col }}; grid-row: {{ t.row }};" title="{{ t.name }}{% if st.visited %} (visited){% endif %}"><span aria-hidden="true">{{ t.abbr }}</span><span class="visually-hidden">{{ t.name }}{% if st.visited %}, visited{% endif %}</span></li>
-      {%- endfor %}
-    </ul>
-    <figcaption class="us-map-key"><span class="key-swatch is-visited" aria-hidden="true"></span> Visited <span class="key-swatch" aria-hidden="true"></span> Not yet</figcaption>
+    <div class="us-map-wrap">
+      <svg class="us-map" viewBox="0 0 975 610" role="group" aria-label="Map of US states. Visited states are highlighted. Select a state for details.">
+        {% include us-states-paths.html %}
+      </svg>
+      <div class="us-tip" role="status" aria-live="polite" hidden></div>
+    </div>
+    <figcaption class="us-map-key"><span class="key-swatch is-visited" aria-hidden="true"></span> Visited <span class="key-swatch" aria-hidden="true"></span> Not yet <span class="us-map-hint">Hover or tap a state for details.</span></figcaption>
   </figure>
+  <script type="application/json" id="us-visits">{{ visited | jsonify }}</script>
   <details class="states-details">
   <summary>All states as a list</summary>
   <ul class="states">

@@ -87,7 +87,7 @@ Book `status` is `reading`, `read` or `want`; optional `note` and `link`. Articl
 
 ## Travel
 `_data/travel.yml`:
-- The US map on the Travel page is drawn from `_data/us_tiles.yml` (one square per state). Mark a state as visited in `travel.yml` and it turns highlighted on the map; no change to `us_tiles.yml` needed.
+- The US map on the Travel page uses state outlines in `_includes/us-states-paths.html` (generated; do not edit). Mark a state as visited in `travel.yml` and it is highlighted on the map; its `when` and `note` show when someone hovers or taps the state.
 - `states`: all 50 US states. Mark one as visited: `- { name: Colorado, visited: true, when: "2025", note: Road trip }`.
 - `places`: optional cities or countries (`name`, `country`, `lat`, `lon`, `when`, `note`, optional `photo` + `photo_alt`). They show as cards with pins on a world map (`travel_map: true` in `_config.yml`).
 

@@ -12,7 +12,7 @@ Why the site looks the way it does. Newest first within each section. Update thi
 ## Content and wording
 - **Facts match the résumés (2026-12-18).** Contracts are "screened" (not "searchable"); audits grew from about 50 hospitals a year ("dozens a year" on the site) to thousands; EXL says "accuracy for specific query categories from 30% to 90%+" with no rep count; Tiger title is "Data Scientist (AI Engineer)".
 - **Name.** The site uses "Guru Parasaram" (2026-12-18), matching the résumés and LinkedIn. The legal name is not shown on the site. Links: linkedin.com/in/guruparasaram, github.com/guruparasaram, guruparasaram.github.io.
-- **Travel map.** A tile grid (one square per state, placed roughly by geography) instead of state outlines: no map data to download, equal-size squares stay readable on phones, and the full list stays in a collapsible section for screen readers and notes.
+- **Travel map.** Real state outlines (us-atlas, Albers USA projection with Alaska and Hawaii inset), inline SVG with no map library. Each state is a focusable button: hover, tap or Tab shows its name and visit details; a second tap or Escape hides it. Coordinates rounded to whole pixels to keep the page light (about 25 KB gzipped). A tile grid was tried first but replaced with real outlines at Guru's request.
 - **Experience, not CV.** The work-history page is "Experience" at `/experience/`; `/cv/` and `/resume/` redirect. The PDF is `assets/guru-parasaram.pdf`. No job-seeking language anywhere.
 - **Credit for the payment-integrity result.** It came from a multi-team program. Guru led technical development of its AI core (agentic contract extraction) and worked with business and legal leads. Wording: "Led the AI core of a payment-integrity program that identified millions of dollars in overpayments." Never imply he alone found or saved the money. This matches his LinkedIn.
 - **General figures, in words.** "millions of dollars", "tens of thousands of contracts", "thousands of service reps", "tens of thousands of requests per second". No exact amounts or counts, and no placeholders like `$xx M`.
@@ -47,7 +47,7 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [ ] Optional: link the X profile from the Home buttons and footer.
 
 ## Changelog
-- **2026-12-18** · Facts aligned with the résumés; travel tile map; certifications.
+- **2026-12-18** · Facts aligned with the résumés; travel map (real outlines, hover/tap); certifications.
 - **2026-12-18** · Phone layout decision added (non-sticky header, tap areas).
 - **2026-12-18** · Name decision added (Guru Parasaram); PDF path is now `assets/guru-parasaram.pdf`.
 - **2026-11-02** · First version, collected from the redesign and follow-up sessions (PRs #1-#6).

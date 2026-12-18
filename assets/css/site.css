@@ -247,11 +247,20 @@ html:not([data-mode="game"]) .game-only, .no-js .game-only { display: none !impo
 .state-meta { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); }
 :root[data-mode="game"] .state { border: 2px solid var(--edge); border-radius: 4px; }
 .us-map-figure { margin: 0 0 1.25rem; }
-.us-map { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 4px; max-width: 40rem; }
-.us-tile { aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: clamp(.58rem, 2.3vw, .85rem); font-weight: 600; }
-.us-tile.is-visited { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-:root[data-mode="game"] .us-tile { border: 2px solid var(--edge); border-radius: 2px; }
-.us-map-key { display: flex; align-items: center; gap: .4rem; margin-top: .6rem; font-size: .85rem; color: var(--muted); }
+.us-map-wrap { position: relative; max-width: 48rem; }
+.us-map { display: block; width: 100%; height: auto; }
+.us-state { fill: color-mix(in srgb, var(--ink) 14%, var(--bg)); stroke: var(--bg); stroke-width: 1; stroke-linejoin: round; cursor: pointer; transition: fill .15s; }
+.us-state.is-visited { fill: var(--accent); }
+.us-state:hover, .us-state.is-active { fill: var(--warm); }
+.us-state:focus { outline: none; }
+.us-state:focus-visible { stroke: var(--ink); stroke-width: 3; }
+:root[data-mode="game"] .us-state { stroke: var(--edge); stroke-width: 1.5; }
+.us-tip { position: absolute; z-index: 5; pointer-events: none; max-width: 15rem; padding: .45rem .65rem; border-radius: 8px; background: var(--ink); color: var(--bg); font-size: .85rem; line-height: 1.35; box-shadow: 0 4px 14px rgb(0 0 0 / .18); transform: translate(-50%, calc(-100% - 10px)); white-space: normal; }
+.us-tip strong { display: block; }
+.us-map-key { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: .6rem; font-size: .85rem; color: var(--muted); }
+.us-map-hint { margin-left: auto; }
+@media (max-width: 520px) { .us-map-hint { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .us-state { transition: none; } }
 .key-swatch { display: inline-block; width: .9rem; height: .9rem; border-radius: 3px; border: 1px solid var(--line); background: var(--surface); margin-left: .6rem; }
 .key-swatch:first-child { margin-left: 0; }
 .key-swatch.is-visited { background: var(--accent); border-color: var(--accent); }

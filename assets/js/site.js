@@ -314,6 +314,75 @@
   }
   if (mode() === 'game') initGame();
 
+  /* ---------------- US travel map ----------------
+     Hover, focus or tap a state to see its name and whether it was visited.
+     Visit details come from the JSON block the Travel page renders. */
+  var usMap = document.querySelector('.us-map');
+  if (usMap) {
+    var tip = document.querySelector('.us-tip');
+    var wrap = document.querySelector('.us-map-wrap');
+    var visits = {};
+    try {
+      JSON.parse(document.getElementById('us-visits').textContent).forEach(function (v) { visits[v.name] = v; });
+    } catch (e) { /* no details; names still show */ }
+    var active = null;
+    var tipText = function (name) {
+      var v = visits[name];
+      var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+      if (!v) return '<strong>' + esc(name) + '</strong>Not visited yet';
+      var extra = [v.when, v.note].filter(Boolean).map(esc).join(' · ');
+      return '<strong>' + esc(name) + '</strong>Visited' + (extra ? ' · ' + extra : '');
+    };
+    var place = function (el, x, y) {
+      var box = wrap.getBoundingClientRect();
+      if (x == null) { var r = el.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top; }
+      var left = Math.min(Math.max(x - box.left, 70), box.width - 70);
+      tip.style.left = left + 'px';
+      tip.style.top = Math.max(y - box.top, 40) + 'px';
+    };
+    var show = function (el, x, y) {
+      if (active && active !== el) active.classList.remove('is-active');
+      active = el;
+      el.classList.add('is-active');
+      tip.innerHTML = tipText(el.getAttribute('data-state'));
+      tip.hidden = false;
+      place(el, x, y);
+    };
+    var hide = function () {
+      if (active) active.classList.remove('is-active');
+      active = null;
+      tip.hidden = true;
+    };
+    usMap.addEventListener('pointermove', function (e) {
+      var el = e.target.closest('.us-state');
+      if (el && e.pointerType === 'mouse') show(el, e.clientX, e.clientY);
+    });
+    usMap.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hide(); });
+    var wasActive = false, lastPointer = 'mouse';
+    usMap.addEventListener('pointerdown', function (e) {
+      lastPointer = e.pointerType;
+      wasActive = !!active && active === e.target.closest('.us-state');
+    });
+    usMap.addEventListener('click', function (e) {
+      var el = e.target.closest('.us-state');
+      if (!el) return;
+      if (wasActive && lastPointer !== 'mouse') { wasActive = false; hide(); return; }
+      show(el, e.clientX || null, e.clientY || null);
+    });
+    usMap.addEventListener('focusin', function (e) {
+      var el = e.target.closest('.us-state');
+      if (el) show(el);
+    });
+    usMap.addEventListener('focusout', function (e) { if (!usMap.contains(e.relatedTarget)) hide(); });
+    usMap.addEventListener('keydown', function (e) {
+      var el = e.target.closest('.us-state');
+      if (!el) return;
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(el); }
+      if (e.key === 'Escape') { hide(); }
+    });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.us-map')) hide(); });
+  }
+
   /* ---------------- X / Twitter feed ----------------
      Loads X's widget script on the Feed page. It turns the timeline link and
      any selected-post blockquotes into embeds. If the script is blocked, the
