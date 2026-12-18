@@ -84,6 +84,7 @@ Commit `~/dotfiles` to a private GitHub repo. Never commit secrets (API keys, to
 
 ## Changelog
 Site and docs history, newest first. PRs are in [GitHub](https://github.com/guruparasaram/guruparasaram.github.io/pulls?q=is%3Apr).
+- **2026-12-18** · Travel: Illinois and Massachusetts marked visited (12 states).
 - **2026-12-18** · Travel: US map (real state outlines) with visited states highlighted; hover, tap or keyboard-focus a state for its name and visit details. 10 western states marked visited. Experience: Certifications section; Tiger title "Data Scientist (AI Engineer)"; EXL figures match the résumés (30% to 90%+ for specific query categories; no rep count); "screened" instead of "searchable"; audits "from dozens of hospitals a year to thousands".
 - **2026-12-18** · Phones: header scrolls away so the game HUD stays reachable; bigger tap areas for footer, contact and Life tab links; US states in two columns.
 - **2026-12-18** · Name is now Guru Parasaram everywhere; links updated to linkedin.com/in/guruparasaram, github.com/guruparasaram and guruparasaram.github.io; PDF renamed `assets/guru-parasaram.pdf`, photo `assets/img/guru.jpg`.

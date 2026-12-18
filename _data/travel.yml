@@ -15,7 +15,7 @@ states:
   - { name: Georgia }
   - { name: Hawaii }
   - { name: Idaho, visited: true }
-  - { name: Illinois }
+  - { name: Illinois, visited: true }
   - { name: Indiana }
   - { name: Iowa }
   - { name: Kansas }
@@ -23,7 +23,7 @@ states:
   - { name: Louisiana }
   - { name: Maine }
   - { name: Maryland }
-  - { name: Massachusetts }
+  - { name: Massachusetts, visited: true }
   - { name: Michigan }
   - { name: Minnesota }
   - { name: Mississippi }
