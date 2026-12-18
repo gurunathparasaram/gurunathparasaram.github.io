@@ -30,8 +30,8 @@ roles:
     location: USA
     dates: Aug 2024 – Sep 2024
     summary: >-
-      Built tools for analyzing text embeddings in language models and the patterns in
-      their high-dimensional representations.
+      Worked on interpretability of LLMs: built tools for analyzing text embeddings in
+      language models and the patterns in their high-dimensional representations.
     stack: Python, PyTorch, Hugging Face
 
   - company: Zoho Corporation
