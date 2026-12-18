@@ -1,12 +1,12 @@
 # Shared profile data. Used by the Home page, the Experience page and the footer.
-name: Gurunath Parasaram
-full_name: Reddy Gurunatha Swamy Parasaram
+name: Guru Parasaram
+full_name: Guru Parasaram
 role: AI Engineer
-photo: /assets/img/gurunath.jpg
-photo_alt: Gurunath Parasaram, smiling, wearing glasses and a dark jacket, with snowy pine trees behind him.
+photo: /assets/img/guru.jpg
+photo_alt: Guru Parasaram, smiling, wearing glasses and a dark jacket, with snowy pine trees behind him.
 
 # Figures stay general on the public site ("millions of dollars", "tens of thousands").
-# The payment-integrity result belongs to a multi-team program; credit Gurunath
+# The payment-integrity result belongs to a multi-team program; credit Guru
 # with leading its AI core, never with finding the money alone.
 summary: >-
   AI Engineer with 6+ years building production ML and LLM systems. Led the AI
@@ -56,10 +56,10 @@ email_domain: gmail.com
 
 links:
   - label: LinkedIn
-    url: https://www.linkedin.com/in/pgurunath/
+    url: https://www.linkedin.com/in/guruparasaram/
     icon: link
   - label: GitHub
-    url: https://github.com/gurunathparasaram
+    url: https://github.com/guruparasaram
     icon: code
   - label: Google Scholar
     url: https://scholar.google.com/citations?user=tqS7ZN8AAAAJ&hl=en

@@ -1,16 +1,16 @@
 # ------------------------------------------------------------------
 # Site settings. Restart `bundle exec jekyll serve` after editing.
 # ------------------------------------------------------------------
-title: Gurunath Parasaram
+title: Guru Parasaram
 description: AI Engineer. Production ML and LLM systems, agentic AI, healthcare AI.
-url: https://gurunathparasaram.github.io
+url: https://guruparasaram.github.io
 baseurl: ""
 lang: en
 theme: null  # no gem theme; all layouts live in this repo
 author:
-  name: Gurunath Parasaram
+  name: Guru Parasaram
 
-# Twitter / X handle WITHOUT the "@" (for example: gurunath). Leave empty
+# Twitter / X handle WITHOUT the "@" (for example: guru). Leave empty
 # until you have one: the Life > Feed page then shows a short note instead.
 twitter_handle: "guru__nath"
 

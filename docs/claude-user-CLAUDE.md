@@ -1,8 +1,8 @@
-# Gurunath's working preferences (all projects)
+# Guru's working preferences (all projects)
 
 <!--
 Copy this file to ~/.claude/CLAUDE.md on each computer so Claude Code loads it in every project.
-The master copy lives in the gurunathparasaram.github.io repo at docs/claude-user-CLAUDE.md.
+The master copy lives in the guruparasaram.github.io repo (github.com/guruparasaram/guruparasaram.github.io) at docs/claude-user-CLAUDE.md.
 -->
 
 ## Contents
@@ -56,4 +56,5 @@ The master copy lives in the gurunathparasaram.github.io repo at docs/claude-use
 - No job-seeking language in public profiles.
 
 ## Changelog
+- 2026-12-18: Name is now Guru; repo renamed to guruparasaram.github.io.
 - 2026-11-02: First version, collected from the website redesign sessions.

@@ -1,4 +1,4 @@
-/* gurunathparasaram.github.io — no dependencies, no build step. */
+/* guruparasaram.github.io — no dependencies, no build step. */
 (function () {
   'use strict';
 

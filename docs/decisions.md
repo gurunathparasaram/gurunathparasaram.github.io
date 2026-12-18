@@ -6,12 +6,13 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [Content and wording](#content-and-wording)
 - [Features](#features)
 - [Design](#design)
-- [Open to-dos for Gurunath](#open-to-dos-for-gurunath)
+- [Open to-dos for Guru](#open-to-dos-for-guru)
 - [Changelog](#changelog)
 
 ## Content and wording
-- **Experience, not CV.** The work-history page is "Experience" at `/experience/`; `/cv/` and `/resume/` redirect. The PDF is `assets/gurunath-parasaram.pdf`. No job-seeking language anywhere.
-- **Credit for the payment-integrity result.** It came from a multi-team program. Gurunath led technical development of its AI core (agentic contract extraction) and worked with business and legal leads. Wording: "Led the AI core of a payment-integrity program that identified millions of dollars in overpayments." Never imply he alone found or saved the money. This matches his LinkedIn.
+- **Name.** The site uses "Guru Parasaram" (2026-12-18), matching the résumés and LinkedIn. The legal name is not shown on the site. Links: linkedin.com/in/guruparasaram, github.com/guruparasaram, guruparasaram.github.io.
+- **Experience, not CV.** The work-history page is "Experience" at `/experience/`; `/cv/` and `/resume/` redirect. The PDF is `assets/guru-parasaram.pdf`. No job-seeking language anywhere.
+- **Credit for the payment-integrity result.** It came from a multi-team program. Guru led technical development of its AI core (agentic contract extraction) and worked with business and legal leads. Wording: "Led the AI core of a payment-integrity program that identified millions of dollars in overpayments." Never imply he alone found or saved the money. This matches his LinkedIn.
 - **General figures, in words.** "millions of dollars", "tens of thousands of contracts", "thousands of service reps", "tens of thousands of requests per second". No exact amounts or counts, and no placeholders like `$xx M`.
 - **Short experience.** 1-3 sentences per role plus a stack line; the PDF has the full résumé. The Tiger Analytics title is **Data Scientist**, matching the résumé on file.
 - **Privacy.** No client names, internal product names, client-related US states, visa or work-authorization status, phone number, or home city. Job locations say "USA" or "India".
@@ -31,8 +32,8 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - Plain mode: warm paper palette, Fraunces headings, system body font. Game mode: meadow (light) or night-sky (dark) palette, Press Start 2P for labels, chunky borders, quest map, HUD, toast.
 - Inspirations, not copied: text-first AI researcher sites; recruiter-friendly impact up front; game-style portfolios that keep a professional default and an easy exit.
 
-## Open to-dos for Gurunath
-- [ ] Replace the placeholder `assets/gurunath-parasaram.pdf` with the Overleaf export.
+## Open to-dos for Guru
+- [ ] Replace the placeholder `assets/guru-parasaram.pdf` with the Overleaf export.
 - [ ] Mark visited states in `_data/travel.yml`.
 - [ ] Add posts to `_data/x_posts.yml`; check the live X timeline in a normal and a private browser window.
 - [ ] Add LinkedIn posts or talks to `_data/news.yml` as they happen.
@@ -43,4 +44,5 @@ Why the site looks the way it does. Newest first within each section. Update thi
 - [ ] Optional: link the X profile from the Home buttons and footer.
 
 ## Changelog
+- **2026-12-18** · Name decision added (Guru Parasaram); PDF path is now `assets/guru-parasaram.pdf`.
 - **2026-11-02** · First version, collected from the redesign and follow-up sessions (PRs #1-#6).

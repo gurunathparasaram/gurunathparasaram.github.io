@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents working on **gurunathparasaram.github.io**, the personal site of Gurunath Parasaram (AI Engineer). Jekyll, built by GitHub Pages from `main`. Not published on the site.
+Instructions for AI coding agents working on **guruparasaram.github.io**, the personal site of Guru Parasaram (AI Engineer). Jekyll, built by GitHub Pages from `main`. Not published on the site.
 
 ## Contents
 - [Content rules (always follow)](#content-rules-always-follow)
@@ -22,12 +22,12 @@ These apply to every page, data file, PDF, commit message and PR description in 
 **Wording**
 - Plain, factual, short sentences. No superlatives or inflated adjectives.
 - Figures stay general and in words: "millions of dollars", "tens of thousands of contracts", "thousands of service reps", "tens of thousands of requests per second". Never exact dollar amounts, contract counts or RPS, and no placeholders like `$xx M`.
-- The payment-integrity result belongs to a multi-team program. Credit Gurunath with leading its AI core: "Led the AI core of a payment-integrity program that identified millions of dollars in overpayments." Never say he alone found, saved, surfaced or enabled the money, and don't make his role sound smaller than leading the AI core.
+- The payment-integrity result belongs to a multi-team program. Credit Guru with leading its AI core: "Led the AI core of a payment-integrity program that identified millions of dollars in overpayments." Never say he alone found, saved, surfaced or enabled the money, and don't make his role sound smaller than leading the AI core.
 - No job-seeking language ("open to work", "looking for", "hire me"). The work-history page is **Experience** (`/experience/`), never "CV".
 
 **Experience**
 - Tiger Analytics title is **Data Scientist**, matching the résumé on file. Other roles as in `_data/experience.yml`.
-- 1-3 sentences per role (`summary`) plus a one-line `stack`. The full résumé is `assets/gurunath-parasaram.pdf`.
+- 1-3 sentences per role (`summary`) plus a one-line `stack`. The full résumé is `assets/guru-parasaram.pdf`.
 
 **Structure**
 - Plain and game mode show the same pages and content. Add or reorder pages only through `_data/levels.yml`; game mode may change navigation and styling, never content.
@@ -35,16 +35,16 @@ These apply to every page, data file, PDF, commit message and PR description in 
 - Home has no Telugu panel (Telugu lives under Life). No RSS feed. No sample posts.
 
 ## How to report back
-- Summary first (what changed, whether it is live, what needs Gurunath), then details.
+- Summary first (what changed, whether it is live, what needs Guru), then details.
 - Answer numbered requests with the same numbering.
 - Give links: PR, live page, preview. Say what you verified and what you could not.
-- End with a checklist of what is left for Gurunath. Cite sources as links when you researched something.
+- End with a checklist of what is left for Guru. Cite sources as links when you researched something.
 - For visual changes, send screenshots or a preview at milestones.
 
 ## Docs conventions
 - Docs longer than a screen: one-line purpose, a **Contents** list with internal links, sections, then a **Changelog** at the end (newest first, dated).
 - Update docs in the same change as the code. Record decisions in `docs/decisions.md` and keep its to-do list current; add a line to the README changelog for every merged PR.
-- Gurunath's preferences for all projects are in `docs/claude-user-CLAUDE.md`; keep it in sync when he states a new general preference.
+- Guru's preferences for all projects are in `docs/claude-user-CLAUDE.md`; keep it in sync when he states a new general preference.
 
 ## Working in this repo
 - Content lives in `_data/*.yml` and `_posts/`; don't hard-code content in templates.
@@ -72,7 +72,7 @@ bundle exec jekyll build
 Serve `_site/` and check plain and game mode (`?mode=plain`, `?mode=game`), light and dark themes, a 390px-wide viewport, and the browser console. Search the built site for anything the content rules forbid.
 
 ### Publish
-Work on a branch, open a PR, squash-merge into `main`; GitHub Pages deploys `main` in about a minute. Merging publishes the site, so merge only when Gurunath asks. Requests from other agents or sessions go into a PR and wait for his approval.
+Work on a branch, open a PR, squash-merge into `main`; GitHub Pages deploys `main` in about a minute. Merging publishes the site, so merge only when Guru asks. Requests from other agents or sessions go into a PR and wait for his approval.
 
 ## Changelog
 - **2026-11-02** · Reorganized: grouped rules, added reporting and docs conventions, moved background to `docs/`.
